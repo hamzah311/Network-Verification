@@ -1,0 +1,11 @@
+services:
+  mininet:
+    build: .
+    container_name: mininet
+    privileged: true
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    command: /bin/bash
